@@ -1,0 +1,6 @@
+services:
+  minikube:
+    image: minikube
+    build:
+      context: .
+      dockerfile: ./Dockerfile
